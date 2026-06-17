@@ -1,0 +1,5 @@
+[build]
+buildCommand = "mvn -B -DskipTests clean install"
+
+[deploy]
+startCommand = "java -Dserver.port=$PORT $JAVA_OPTS -jar target/*jar"
